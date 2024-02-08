@@ -2,6 +2,9 @@
 ### Hoofdpagina
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/2bf60f99-c43e-4de8-a2f0-406f53b7509f)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/d65a45f2-30e4-45d7-beda-0b0ebc3bcf52)
+  
+**Groen = gelijk, Roze = verschil**  
+  
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/dc955ddc-39ef-465d-b506-f93425046aa7)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4996290e-094e-4f6e-91cc-89e7df964dbe)
 
