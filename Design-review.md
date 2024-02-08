@@ -1,0 +1,20 @@
+## White space & consistency
+### Hoofdpagina
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/2bf60f99-c43e-4de8-a2f0-406f53b7509f)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/d65a45f2-30e4-45d7-beda-0b0ebc3bcf52)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/dc955ddc-39ef-465d-b506-f93425046aa7)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4996290e-094e-4f6e-91cc-89e7df964dbe)
+
+
+### Detailpagina
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/48b540e1-650e-4c09-abd1-189338a6451c)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/65bc53f4-be73-4f14-bcfe-6bfa6637b210)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/3fe62d77-3a99-45aa-a663-182ca5a56db3)
+
+### Uploadpagina
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4d66e071-af01-4037-9bf2-d9b557d11bdc)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/13e00433-3365-4fd1-ae45-c9c39102151f)
+
+## Contrast
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/6310900a-75af-46ef-838f-d552ab702d1a)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/8046fe8a-d471-4e95-88ad-e9e3e0014ba7)
