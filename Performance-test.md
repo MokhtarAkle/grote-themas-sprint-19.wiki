@@ -13,6 +13,10 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/192606c3-e0bf-48fd-bd5a-b2af9a42ff73)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/36a82f56-cb98-41cf-b4e5-393313734efa)
 
+# Netwerk
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/a78b0d1b-4cc9-4d75-a120-30b18ee1726e)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/9b011ea8-3951-4ba1-a6d2-38e5442c8d89)
+
 
 # Conclusie
 
