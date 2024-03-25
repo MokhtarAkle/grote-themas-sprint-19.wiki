@@ -18,6 +18,8 @@
 ## Before
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/a78b0d1b-4cc9-4d75-a120-30b18ee1726e)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/9b011ea8-3951-4ba1-a6d2-38e5442c8d89)
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/776daf48-38ef-4e62-950e-0bf251c212db)
+
 
 ## After
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/acc5e32d-8282-4dac-b96b-e8798b013985)
