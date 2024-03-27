@@ -51,6 +51,13 @@ De conclusie na mijn research is dat Auth.js meer ondersteuning heeft en al een 
 **Reddit discussie 2: https://www.reddit.com/r/nextjs/comments/18rwh7a/prisma_vs_drizzle_in_2024_has_prisma_gotten_any/**   
 
 Prisma heeft zelf een extensieve side-by-side gedaan voor de twee ORM's met als conclusie dat ze eigenlijk erg op elkaar lijken en in mijn geval dezelfde functionaliteit leveren. Er zijn verschillen zoals het level van abstractie dat een verschil kan maken voor developen maar over het algemeen leveren ze dezelfde functionaliteiten in een ander jasje in mijn ogen. De community is ook verdeeld over de twee ORM's met Prisma als de huidige favoriet, vooral vanwege het feit dat het een stuk ouder is dan Drizzle en dus meer gebruikers heeft.
+
+### Vercel postgres vs andere opties
+
+Uiteindelijk moest ik een keuze maken voor mijn gehoste db ipv de lokale db. Om te beginnen ben ik langs gegaan bij Krijn voor advies hierover. Krijn gaf hier het advies om het simpel te houden en een SQL server gebaseerde database te gebruiken zoals je kan doen bij MySQL. Omdat SQL server een oude technologie is met veel setup voor MySQL en geavanceerde documentatie, koos ik ervoor om een meer moderne, passende oplossing op te zoeken. 
+
+Ik begon mijn zoek door de Drizzle docs te lezen voor ondersteunde implementatie aangezien drizzle vooral zou praten met de db. Hier kwam ik al snel Postgresql tegen, een soort dialect voor SQL dat in veel moderne systemen gebruikt wordt. Ik zag hier meteen twee systemen die me bekend voor kwamen, namelijk Supabase en Vercel Postgres. Supabase kwam veel voor toen ik op zoek was naar een authenticatie systeem als een goede combinatie met prisma en/ of drizzle. Vercel kwam ik uiteraard tegen omdat ik hier al meerdere keren websites heb gehost. Na de documentatie van beide te vergelijken ben ik tot de keuze gekomen om Vercel Postgres te gebruiken. Dit komt omdat ik al eerder goede ervaringen heb gehad met Vercel als host, de service gratis is en goed gedocumenteerd is. Supabase had weinig documentatie voor mijn specifieke tech stack en het voelde onnodig om nog meer nieuwe technologie toe te voegen aan een component vol met nieuwe technologieen.
+
 # Ontwerpen
 
 # Bouwen
