@@ -61,11 +61,3 @@ Prisma heeft zelf een extensieve side-by-side gedaan voor de twee ORM's met als 
 Uiteindelijk moest ik een keuze maken voor mijn gehoste db ipv de lokale db. Om te beginnen ben ik langs gegaan bij Krijn voor advies hierover. Krijn gaf hier het advies om het simpel te houden en een SQL server gebaseerde database te gebruiken zoals je kan doen bij MySQL. Omdat SQL server een oude technologie is met veel setup voor MySQL en geavanceerde documentatie, koos ik ervoor om een meer moderne, passende oplossing op te zoeken. 
 
 Ik begon mijn zoek door de Drizzle docs te lezen voor ondersteunde implementatie aangezien drizzle vooral zou praten met de db. Hier kwam ik al snel Postgresql tegen, een soort dialect voor SQL dat in veel moderne systemen gebruikt wordt. Ik zag hier meteen twee systemen die me bekend voor kwamen, namelijk Supabase en Vercel Postgres. Supabase kwam veel voor toen ik op zoek was naar een authenticatie systeem als een goede combinatie met prisma en/ of drizzle. Vercel kwam ik uiteraard tegen omdat ik hier al meerdere keren websites heb gehost. Na de documentatie van beide te vergelijken ben ik tot de keuze gekomen om Vercel Postgres te gebruiken. Dit komt omdat ik al eerder goede ervaringen heb gehad met Vercel als host, de service gratis is en goed gedocumenteerd is. Supabase had weinig documentatie voor mijn specifieke tech stack en het voelde onnodig om nog meer nieuwe technologie toe te voegen aan een component vol met nieuwe technologieen.
-
-# Ontwerpen
-
-# Bouwen
-
-# Integreren
-
-# Testen
