@@ -1,0 +1,22 @@
+# Gesprek 12-03-2024
+
+Om mijn voortgang te delen en meer informatie te krijgen over de verwachtingen en wensen van de opdrachtgever, moesten we een gesprek plannen. Joost zou contact leggen met de opdrachtgever dus liet hij me weten dat hij deze dag contact zou leggen en ik uitgenodigd zou worden voor het gesprek. We hebben toen via teams met de opdrachtgever gesproken waar we kort naar mijn planning hebben gekeken voor een overzicht van mijn gemaakte en geplande werk. Vervolgens heb ik gevraagd of er nog functies of verbeteringen waren die ze graag zou zien in het project waarna ik een lijst van nog niet geimplementeerde features toegestuurd kreeg. Na dit gesprek hebben we afgesproken om 18-04 elkaar op locatie te spreken om de toevoegingen, voortgang en planning in meer detail te bespreken.
+
+_Geplande afspraak_  
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/49c599e5-7fcf-44d0-927a-3e7ea800a62c)
+
+# Gesprek 18-03-2024
+
+_Ontvangen feedback_  
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/a8bbc045-a6ce-41ef-9619-9c68fffdd2ea)
+
+Als voorbereiding op dit gesprek heb ik de lijst van eerder gestuurde toevoegingen omgezet in issues zodat deze makkelijk toegevoegd kunnen worden aan de planning. Tijdens het gesprek begon ik door mijn voortgang te laten zien in de vorm van de nieuwe toegevoegde systemen en de meer verstopte toevoegingen zoals de toegankelijkheid verbeteringen. Nadat ik de veranderingen had laten zien, zijn we gaan kijken naar de nieuwe toevoegingen om deze te prioriteren. Ze heeft toen uitgelegd dat dit een verouderde lijst van feedback was en een paar van de punten al geimplementeerd zijn. 
+
+_Inspiratie_
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/d61ff1b5-0e84-470c-bef5-ded058aeb5d1)
+  
+
+We hebben de overige feedback toen besproken en de belangrijkste punten toegevoegd aan de planning. Ik heb ook om voorbeelden gevraagd voor de nieuwe features waarna ze deze in detail heeft uitgelegd en bronnen heeft gegeven die ik kon gebruiken voor inspiratie. Verder heeft ze me toegang gegeven tot een miro bord dat eerder gebruikt was om de werkvormen te plannen zodat ik deze makkelijker zou kunnen implementeren. Ten slotte hebben we een afspraak gemaakt voor 03-04 om de voortgang te bespreken.
+
+_Miro bord_   
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/ea30f464-d226-4fa4-94b6-5ab5f3ab1671)
