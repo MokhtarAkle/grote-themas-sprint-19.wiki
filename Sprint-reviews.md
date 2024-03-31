@@ -18,3 +18,5 @@ Ten slotte heb ik om feedback gevraagd van mijn medestudenten waarna ze verschil
 
 ![IMG_0849](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/88b97535-aeca-4ffd-a7b6-fb6416a22663)
 
+# Week 8 
+
