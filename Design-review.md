@@ -8,7 +8,7 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/dc955ddc-39ef-465d-b506-f93425046aa7)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4996290e-094e-4f6e-91cc-89e7df964dbe)
 
-**Na aanpassing is elke card even groot**
+**Na aanpassing is elke card even groot.**
 <img width="1503" alt="Screenshot 2024-04-24 at 11 52 58" src="https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/112855849/ca97201e-2384-4f92-b2c8-647559904e0f">
   
 **Rood = verschil, rechter card is nog in goede staat. Aspect ratio van foto's moeten aangepast worden.**
@@ -22,6 +22,9 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/3fe62d77-3a99-45aa-a663-182ca5a56db3)
   
 **De plaatsing en witruimte verschilt ook per pagina.**
+
+**Na verandering zijn de elementen op de pagina netter uitgelijnd.**
+<img width="1512" alt="Screenshot 2024-04-24 at 11 51 34" src="https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/112855849/040cda1b-8156-4ded-98e0-c2c1eb6f909f">
   
 ### Uploadpagina
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4d66e071-af01-4037-9bf2-d9b557d11bdc)
