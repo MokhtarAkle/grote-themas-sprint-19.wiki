@@ -10,7 +10,6 @@
 
 **Na aanpassing is elke card even groot**
 <img width="1503" alt="Screenshot 2024-04-24 at 11 52 58" src="https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/112855849/ca97201e-2384-4f92-b2c8-647559904e0f">
-
   
 **Rood = verschil, rechter card is nog in goede staat. Aspect ratio van foto's moeten aangepast worden.**
 
