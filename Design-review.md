@@ -31,6 +31,9 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/13e00433-3365-4fd1-ae45-c9c39102151f)
   
 **Inconsistent witruimte tussen elementen, ook elementen die overeenkomen.**
+
+**Na verandering zijn de elementen op de pagina netter uitgelijnd.**
+<img width="1512" alt="Screenshot 2024-04-24 at 12 54 38" src="https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/112855849/0c147662-4b69-4b75-82fc-e09e51905f71">
   
 ## Contrast
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/6310900a-75af-46ef-838f-d552ab702d1a)
