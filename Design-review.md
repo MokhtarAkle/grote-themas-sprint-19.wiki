@@ -47,3 +47,7 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/1646f279-f180-44e0-b402-39245f67b260)
   
 **Slechte contrast tussen kaartelementen, nav bar en achtergrond**
+
+**Na aanpassing zijn de kleuren van de filters nu wel accessible. We hebben de kleuren ook getest met de WCAG2 analyzer.**
+
+<img width="1323" alt="Screenshot 2024-05-06 at 11 26 58" src="https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/112855849/85040d26-430b-4c87-b3fa-25a25b841da9">
