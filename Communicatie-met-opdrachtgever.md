@@ -25,4 +25,7 @@ _Miro bord_
 # Communicatie 02-04-2024
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4dee4262-2709-4008-8d39-949b78a288bb)
 
+# Gesprek 09-04-2024
+https://icthva-my.sharepoint.com/:v:/g/personal/mokhtar_akle_hva_nl/EVeyv56OtvRLk8MPN9EsBSgBbVLkv1h0-DuQqtLVZdTfww
+
 # Gesprek vervoerregio 23-05-2024
