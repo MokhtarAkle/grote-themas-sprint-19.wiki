@@ -20,3 +20,8 @@ We hebben de overige feedback toen besproken en de belangrijkste punten toegevoe
 
 _Miro bord_   
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/ea30f464-d226-4fa4-94b6-5ab5f3ab1671)
+
+
+# Communicatie 02-04-2024
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/4dee4262-2709-4008-8d39-949b78a288bb)
+
