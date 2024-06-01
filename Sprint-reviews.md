@@ -22,3 +22,7 @@ Ten slotte heb ik om feedback gevraagd van mijn medestudenten waarna ze verschil
 Deze week zijn we vooral gaan kijken naar de verschillende gedragscriteria en de aangeleverde bewijslast van alle FDND agency studenten. We zijn hier stapsgewijs langs elke gedragscriteria gegaan waarna elke persoon zijn bewijslast liet zien. Na dit de bespreken gaven we elkaar advies en feedback om de bewijslast te verbeteren. Nadat we alle criteria langs waren gegaan, zijn we persoonlijke presentaties gaan geven over een gekozen technologie/materie. In mijn geval heb ik een kleine presentatie gegeven over de werking van authenticatie en de benodigde stappen om dit te laten werken in de front-end. Ik heb hier mijn database in meer detail laten zien, de validatie van ZOD uitgelegd, Lucia in detail langs gegaan en de uiteindelijke flow verduidelijkt.
 
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/d044c3e9-067a-4691-b1d8-8dee4e03884a)
+
+# Week 14
+![IMG_1227](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/5734ffea-ac03-4f5d-b88b-7bddc7059ab4)
+
