@@ -13,6 +13,8 @@
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/192606c3-e0bf-48fd-bd5a-b2af9a42ff73)
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/36a82f56-cb98-41cf-b4e5-393313734efa)
 
+# Verbeteringen
+
 # Netwerk
 
 ## Before
