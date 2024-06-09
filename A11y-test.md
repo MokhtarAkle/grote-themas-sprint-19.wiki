@@ -5,6 +5,8 @@
 # Webpagetest
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/1a44dac9-5890-4a0e-b9e3-2f65805007ae)
 
+# Verbeteringen
+
 # A11y Checklist
 
 ### Inhoud
