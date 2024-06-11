@@ -23,6 +23,8 @@ Deze week zijn we vooral gaan kijken naar de verschillende gedragscriteria en de
 
 ![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/d044c3e9-067a-4691-b1d8-8dee4e03884a)
 
-# Week 14
+# Week 14  
+Deze week heb ik mijn voortgang met de accessibility checker gepresenteerd aan mijn mede studenten met de hoop op feedback of ideëen. Ik heb gepresenteerd hoe ik de accessibility checker een target site geef en het resultaten object dat ik hieruit terug krijg. Vervolgens heb ik gepresenteerd hoe ik de opgehaalde data heb gefilterd naar de benodigde data. Ook heb ik laten zien hoe ik de data uit de ruleset heb opgehaald en hoe ik deze heb gelinked aan de ids van de gefaalde regels uit het results object. Ten slotte heb ik gepresenteerd hoe ik deze functie op het moment heb geimplementeerd in het vervoerregio project met de vraag of iemand ideëen had om dit te laten werken. Ook heb ik gevraagd of er nog algemene vragen waren maar helaas is uit beide niets handigs gekomen. Verder was er helaas geen mogelijkheid om handige feedback te geven omdat de code niet finaal was en niet makkelijk te begrijpen was zonder je er op in te lezen.
+
 ![IMG_1227](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/5734ffea-ac03-4f5d-b88b-7bddc7059ab4)
 
