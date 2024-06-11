@@ -28,6 +28,13 @@ _Miro bord_
 # Gesprek 09-04-2024
 https://icthva-my.sharepoint.com/:v:/g/personal/mokhtar_akle_hva_nl/EVeyv56OtvRLk8MPN9EsBSgBbVLkv1h0-DuQqtLVZdTfww
 
+00:00 - 01:20 = Presenteren opties checkbox toevoeging  
+01:20 - 06:00 = Discussie checkbox toevoeging  
+06:00 - 08:10 = Presenteren opties like toevoeging  
+08:10 - 13:15 = Discussie like toevoeging  
+13:15 - 18:25 = Verheldering taak beschrijving  
+19:45 - Eind = Bespreking algemene feedback/gevoel en planning  
+
 # Gesprek vervoerregio 23-05-2024
 
 Vandaag ben ik samen met Rayan langs de opdrachtgever geweest. Hier hebben wij een sprint review gehouden. Tijdens dit gesprek hebben wij:
