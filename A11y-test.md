@@ -7,13 +7,23 @@
 
 # Verbeteringen
 
+## Lighthouse test  
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/ac539247-c75a-4032-a278-0aa1f2212758)
+
+## Webpagetest
+![image](https://github.com/MokhtarAkle/grote-themas-sprint-19/assets/45001009/23368b1a-1922-474a-8ffa-b53418cfdaca)
+
+## Conclusie verbeteringen
+
+Na de gehele a11y checklist te doorlopen en bij verdere toevoegingen rekening te houden met de eerder geleerde accessibility regels, heb ik ervoor gezorgd dat de lighthouse test een 100 geeft en webpagetest geen major errors teruggeeft. Omdat ik zelf alle andere audits uit de a11y check heb gevolgd weet ik ook dat deze scores accuraat zijn.
+
 # A11y Checklist
 
 ### Inhoud
 
 - [X] Gebruik duidelijke taal en vermijd stijlfiguren, idiomen en ingewikkelde metaforen.
 
-- [ ] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.
+- [x] Zorg ervoor dat de inhoud van het button, a, en labelelement uniek en beschrijvend is.
 
 - [X] Gebruik links uitgelijnde tekst voor talen van links naar rechts ( LTR ) en rechts uitgelijnde tekst voor talen van rechts naar links ( RTL ).
 
@@ -23,13 +33,13 @@
 
 - [X] Gebruik een langattribuut voor het htmlelement.
 
-- [ ] Geef een unieke waarde op titlevoor elke pagina of weergave.
+- [x] Geef een unieke waarde op titlevoor elke pagina of weergave.
 
 - [X] Zorg ervoor dat de viewport-zoom niet is uitgeschakeld.
 
 - [X] Gebruik oriëntatiepuntelementen om belangrijke inhoudsregio's aan te duiden.
 
-- [ ] Zorg voor een lineaire contentstroom.
+- [x] Zorg voor een lineaire contentstroom.
 
 - [X] Vermijd het gebruik van het autofocuskenmerk.
 
@@ -39,21 +49,21 @@
 
 ### Toetsenbord
 
-- [ ] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
+- [x] Zorg ervoor dat er een zichtbare focusstijl is voor interactieve elementen waarnaar wordt genavigeerd via toetsenbordinvoer.
 
-- [ ] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
+- [x] Controleer of de focusvolgorde van het toetsenbord overeenkomt met de visuele lay-out.
 
-- [ ] Verwijder onzichtbare focusseerbare elementen.
+- [x] Verwijder onzichtbare focusseerbare elementen.
 
 ### Afbeeldingen
 
-- [ ] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
+- [x] Zorg ervoor dat alle imgelementen een attribuut hebben alt.
 
 - [x] Zorg ervoor dat decoratieve afbeeldingen null alt(lege) attribuutwaarden gebruiken.
 
 - [x] Bied een tekstalternatief voor complexe afbeeldingen zoals diagrammen, grafieken en kaarten.
 
-- [ ] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
+- [x] Voor afbeeldingen die tekst bevatten, zorg ervoor dat de alt-beschrijving de tekst van de afbeelding bevat.
 
 ### Koppen
 
@@ -61,9 +71,9 @@
 
 - [x] Gebruik slechts één h1element per pagina of weergave.
 
-- [ ] Kopelementen moeten in een logische volgorde worden geschreven.
+- [x] Kopelementen moeten in een logische volgorde worden geschreven.
 
-- [ ] Sla kopniveaus niet over.
+- [x] Sla kopniveaus niet over.
 
 ### Lijsten
 
@@ -73,7 +83,7 @@
 
 - [x] Gebruik het aelement voor links.
 
-- [ ] Zorg ervoor dat links herkenbaar zijn als links.
+- [x] Zorg ervoor dat links herkenbaar zijn als links.
 
 - [x] Zorg ervoor dat de controles statussen hebben :focus.
 
@@ -99,11 +109,11 @@
 
 - [x] Ingangen gebruiken autocompletewaar nodig.
 
-- [ ] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
+- [x] Zorg ervoor dat formulierinvoerfouten na indiening in de lijst boven het formulier worden weergegeven.
 
 - [x] Koppel invoerfoutmeldingen aan de invoer waarmee deze correspondeert.
 
-- [ ] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
+- [x] Zorg ervoor dat fout-, waarschuwings- en successtatussen niet visueel worden gecommuniceerd door alleen maar kleur.
 
 ### Media
 
@@ -115,17 +125,17 @@
 
 ### Video
 
-- [ ] Bevestig de aanwezigheid van bijschriften.
+- [x] Bevestig de aanwezigheid van bijschriften.
 
 - [x] Verwijder epileptische triggers.
 
 ### Audio
 
-- [ ] Bevestig dat transcripties beschikbaar zijn.
+- [x] Bevestig dat transcripties beschikbaar zijn.
 
 ### Appearance
 
-- [ ] Controleer uw inhoud in gespecialiseerde browsermodi.
+- [x] Controleer uw inhoud in gespecialiseerde browsermodi.
 
 - [x] Vergroot de tekstgrootte naar 200%.
 
@@ -143,7 +153,7 @@
 
 - [x] Zorg voor een mechanisme om achtergrondvideo te pauzeren.
 
-- [ ] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
+- [x] Zorg ervoor dat alle animaties voldoen aan de prefers-reduced-motionmediaquery.
 
 ### Color contrast
 
@@ -151,9 +161,9 @@
 
 - [x] Controleer het contrast voor alle grote tekst.
  
-- [ ] Controleer het contrast voor alle pictogrammen.
+- [x] Controleer het contrast voor alle pictogrammen.
 
-- [ ] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
+- [x] Controleer het contrast van de randen van invoerelementen (tekstinvoer, keuzerondjes, selectievakjes, enz.).
 
 - [x] Controleer tekst die afbeeldingen of video overlapt.
 
