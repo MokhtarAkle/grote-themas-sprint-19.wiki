@@ -29,3 +29,14 @@ _Miro bord_
 https://icthva-my.sharepoint.com/:v:/g/personal/mokhtar_akle_hva_nl/EVeyv56OtvRLk8MPN9EsBSgBbVLkv1h0-DuQqtLVZdTfww
 
 # Gesprek vervoerregio 23-05-2024
+
+Vandaag ben ik samen met Rayan langs de opdrachtgever geweest. Hier hebben wij een sprint review gehouden. Tijdens dit gesprek hebben wij:
+
+* Ons werk gepresenteerd van de afgelopen tijd
+* Feedback ontvangen op ons werk van de afgelopen tijd
+* Gesproken over de prioritering van de taken die nog openstaan
+* Een inschatting gegeven over hoelang het zal duren om deze opdrachten/taken te realiseren.
+
+Mijn presentatie bestond uit het presenteren van de accessibility checker in progress. Omdat dit veel back-end was en niet veel waar concrete feedback op gegeven kon worden, heb ik in grote lijnen uitgelegd wat ik aan het doen ben zodat we konden bevestigen dat we hetzelfde idee hadden van de verwachte functionaliteit.
+
+Ten slotte zijn we met de opdrachtgever door de issues heen gelopen, dit hebben wij gedaan om weer op 1 lijn te zitten en om te overleggen welke taken de hoogste prioriteit hebben. Door de vooraf uitgevoerde pokerplanning kon ik toen ook gelijk aangeven hoelang het ongeveer zou duren om zo een taak af te ronden om de opdrachtgever een beetje een inschatting te geven wat zij de volgende keer kan verwachten.
