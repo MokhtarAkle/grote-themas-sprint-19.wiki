@@ -2,6 +2,8 @@
 _Week 12_
 
 Vandaag heeft Justus wat uitgelegd over het filteren en maps in Javascript. Hij heeft daarnaast ook in code een voorbeeld gegeven van hoe je dit zou kunnen gebruiken.
+  
+[Gebruik](https://github.com/MokhtarAkle/vervoerregio-amsterdam/wiki/DLC#ibm)
 
 # Client-side scripting for UX
 _Week 14_
@@ -13,6 +15,7 @@ De view-transitions kan je erg simpel houden met een kleine fade bij een page-tr
 Verder heeft hij nog wat uitgelegd over loading states, dit is iets wat ik wil toepassen bij een form die ik ga bouwen.
 
 Hij heeft ons uitgelegd dat het slim is om loading state buttons te gebruiken. Op deze manier is het voor de gebruiker gelijk duidelijk dat de pagina nog aan het laden is.
+
 
 # GSAP -Plugin
 _Week 14_
@@ -31,6 +34,8 @@ Constraint validation voor het stijlen van error meldingen van forms.
 Form states (progressive disclosure). Een formulier die meer uitklapt als je dingen intypt.
 
 Check code conventies van andere bedrijven.
+  
+[Gebruik](https://github.com/MokhtarAkle/grote-themas-sprint-19/wiki/Week-10%E2%80%9020-DLC#verbeteringen-upload-formulier-pe)
 
 # Fronteers meeting
 _Week 15_
